@@ -1,0 +1,1 @@
+What is the Capital City of {stateOrCountry}? {format}
